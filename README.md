@@ -1,3 +1,5 @@
+[![FINOS - Graduated](https://cdn.jsdelivr.net/gh/finos/contrib-toolbox@master/images/badge-graduated.svg)](https://community.finos.org/docs/governance/lifecycle-stages/graduated)
+
 # Fluxnova Testing Framework
 
 ## Description
