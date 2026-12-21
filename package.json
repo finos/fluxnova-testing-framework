@@ -6,6 +6,6 @@
   "author": "FINOS <http://fluxnova.finos.org>",
   "license": "Apache-2.0",
   "dependencies": {
-    "acorn": "8.14.1"
+    "acorn": "8.19.2"
   }
 }
