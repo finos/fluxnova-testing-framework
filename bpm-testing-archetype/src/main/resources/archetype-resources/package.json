@@ -6,6 +6,6 @@
   "author": "<author>",
   "license": "UNLICENSED",
   "dependencies": {
-    "acorn": "8.14.1"
+    "acorn": "8.19.2"
   }
 }
