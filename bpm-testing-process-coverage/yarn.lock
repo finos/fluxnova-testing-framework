@@ -1115,28 +1115,28 @@ boolbase@^1.0.0:
   resolved "https://registry.yarnpkg.com/boolbase/-/boolbase-1.0.0.tgz#68dff5fbe60c51eb37725ea9e3ed310dcc1e776e"
   integrity sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww==
 
-bpmn-js@18.7.0:
-  version "18.7.0"
-  resolved "https://registry.yarnpkg.com/bpmn-js/-/bpmn-js-18.7.0.tgz#6d6c460d23e2ef63534f16197ae72d5abdef5b31"
-  integrity sha512-i4Xkcc5oJajTvsZv6Tmam3Tu4iB1AI4ARq4jGx5KaoJpDl11Qw8O5IurCw3u86Vrhe+a8EmXs1ibs4/oIwlAfg==
+bpmn-js@18.33.1:
+  version "18.33.1"
+  resolved "https://registry.yarnpkg.com/bpmn-js/-/bpmn-js-18.33.1.tgz#69e4b317f773890ba08e894517f360c5845b2357"
+  integrity sha512-xDK8FlRcArp7LekflO6oJM0ld7EIdWl70nq0HFfDaz6FqYtFDzYIcY/Df1rdoKuFkCxciekqtmzp1Tm7AQ8jDw==
   dependencies:
-    bpmn-moddle "^9.0.4"
-    diagram-js "^15.4.0"
-    diagram-js-direct-editing "^3.2.0"
-    ids "^1.0.5"
+    bpmn-moddle "^10.3.1"
+    diagram-js "^15.30.0"
+    diagram-js-direct-editing "^3.6.0"
+    ids "^3.0.2"
     inherits-browser "^0.1.0"
-    min-dash "^4.1.1"
-    min-dom "^4.2.1"
-    tiny-svg "^3.1.2"
+    min-dash "^5.1.0"
+    min-dom "^5.3.0"
+    tiny-svg "^4.1.4"
 
-bpmn-moddle@^9.0.4:
-  version "9.0.4"
-  resolved "https://registry.yarnpkg.com/bpmn-moddle/-/bpmn-moddle-9.0.4.tgz#66728c355a777b857f0f4da6f5b36dcd7c42b7fc"
-  integrity sha512-dr5s3vtOG8NkVSwa8CC55XBIKKwajomSZRb0RiMOOOF6TpqZBZvtbDjpzWICvdd/plDF6uOtaRfSgblPQLAioQ==
+bpmn-moddle@^10.3.1:
+  version "10.4.0"
+  resolved "https://registry.yarnpkg.com/bpmn-moddle/-/bpmn-moddle-10.4.0.tgz#e955ad6e0a26acea97735a681aebaa25ca16aa97"
+  integrity sha512-tzNDPw+jYhu2MzE0/vjgYim2OhXiA8S9Mg5zLnaxhphqFFefygwzpftPk8QQ5DgXz1uAIGepDrKb/EB9lAM0gg==
   dependencies:
-    min-dash "^4.2.1"
-    moddle "^7.0.0"
-    moddle-xml "^11.0.0"
+    min-dash "^5.1.0"
+    moddle "^8.2.1"
+    moddle-xml "^13.0.0"
 
 brace-expansion@^1.1.7:
   version "1.1.22"
@@ -1261,11 +1261,6 @@ commander@^2.20.0:
   resolved "https://registry.yarnpkg.com/commander/-/commander-2.20.3.tgz#fd485e84c03eb4881c20722ba48035e8531aeb33"
   integrity sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==
 
-component-event@^0.2.1:
-  version "0.2.1"
-  resolved "https://registry.yarnpkg.com/component-event/-/component-event-0.2.1.tgz#8262d2be886c999ad4b85ed3e0dfb3b3e98ca9d3"
-  integrity sha512-wGA++isMqiDq1jPYeyv2as/Bt/u+3iLW0rEa+8NQ82jAv3TgqMiCM+B2SaBdn2DfLilLjjq736YcezihRYhfxw==
-
 concat-map@0.0.1:
   version "0.0.1"
   resolved "https://registry.yarnpkg.com/concat-map/-/concat-map-0.0.1.tgz#d8a96bd77fd68df7793a73036a3ba0d5405d477b"
@@ -1388,7 +1383,7 @@ detect-libc@^2.0.3:
   resolved "https://registry.yarnpkg.com/detect-libc/-/detect-libc-2.1.2.tgz#689c5dcdc1900ef5583a4cb9f6d7b473742074ad"
   integrity sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==
 
-diagram-js-direct-editing@^3.2.0:
+diagram-js-direct-editing@^3.6.0:
   version "3.6.0"
   resolved "https://registry.yarnpkg.com/diagram-js-direct-editing/-/diagram-js-direct-editing-3.6.0.tgz#2c30d24236f67082d5f543d1fcf82af78902aac8"
   integrity sha512-zaXChbFqLccq+rji1fnKD9dL90kO7XLJoaENMVqFOxslax8QD7eumwBBpLYS36br7zva9R4bz3YTu0ey3mbHAA==
@@ -1396,7 +1391,7 @@ diagram-js-direct-editing@^3.2.0:
     min-dash "^5.0.0"
     min-dom "^5.3.0"
 
-diagram-js@^15.4.0:
+diagram-js@^15.30.0:
   version "15.30.1"
   resolved "https://registry.yarnpkg.com/diagram-js/-/diagram-js-15.30.1.tgz#3c475e014ddc555613aeed0f9be51e8fd1f8b27c"
   integrity sha512-RPye9d6JYiNABqqRe4fFGVwy/tFIYrfRu/PeVrjx6dlkDj8gsGwuUS7y9KwLEg9hWp0zYXAA1Jz5KNX0dzCdzA==
@@ -1443,11 +1438,6 @@ domhandler@^5.0.2, domhandler@^5.0.3:
   integrity sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==
   dependencies:
     domelementtype "^2.3.0"
-
-domify@^1.4.1:
-  version "1.4.2"
-  resolved "https://registry.yarnpkg.com/domify/-/domify-1.4.2.tgz#2d3e8ac49cae41206cc84be31ca401050ae780a6"
-  integrity sha512-m4yreHcUWHBncGVV7U+yQzc12vIlq0jMrtHZ5mW6dQMiL/7skSYNVX9wqKwOtyO9SGCgevrAFEgOCAHmamHTUA==
 
 domify@^3.0.0:
   version "3.0.0"
@@ -2150,10 +2140,10 @@ htm@^3.1.1:
   resolved "https://registry.yarnpkg.com/htm/-/htm-3.1.1.tgz#49266582be0dc66ed2235d5ea892307cc0c24b78"
   integrity sha512-983Vyg8NwUE7JkZ6NmOqpCZ+sh1bKv2iYTlUkzlWmA5JD2acKoxd4KVxbMmxX/85mtfdnDmTFoNKcg5DGAvxNQ==
 
-ids@^1.0.5:
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/ids/-/ids-1.0.5.tgz#0aeb4777e77e0017a983c9f7b0ca0cccf352afe4"
-  integrity sha512-XQ0yom/4KWTL29sLG+tyuycy7UmeaM/79GRtSJq6IG9cJGIPeBz5kwDCguie3TwxaMNIc3WtPi0cTa1XYHicpw==
+ids@^3.0.2:
+  version "3.0.2"
+  resolved "https://registry.yarnpkg.com/ids/-/ids-3.0.2.tgz#6c934bdc802cddd4bd87a339f103a28a77987d33"
+  integrity sha512-t6YJP4mdC+GHF96Nbis/4FEANhP/8VWmYMvUuYpXvSdrhg5hpIVbq2XZlOA3UWTbtdwPCi0q7jEXOdHkAnqOnw==
 
 ignore@^5.2.0:
   version "5.3.2"
@@ -2646,24 +2636,10 @@ math-intrinsics@^1.1.0:
   resolved "https://registry.yarnpkg.com/math-intrinsics/-/math-intrinsics-1.1.0.tgz#a0dd74be81e2aa5c2f27e65ce283605ee4e2b7f9"
   integrity sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==
 
-min-dash@^4.0.0, min-dash@^4.1.1, min-dash@^4.2.1:
-  version "4.2.3"
-  resolved "https://registry.yarnpkg.com/min-dash/-/min-dash-4.2.3.tgz#936f73a5e00036799134d48d807ff8a09af2835b"
-  integrity sha512-VLMYQI5+FcD9Ad24VcB08uA83B07OhueAlZ88jBK6PyupTvEJwllTMUqMy0wPGYs7pZUEtEEMWdHB63m3LtEcg==
-
 min-dash@^5.0.0, min-dash@^5.1.0:
   version "5.1.0"
   resolved "https://registry.yarnpkg.com/min-dash/-/min-dash-5.1.0.tgz#ab0d892afa7e2b6b257dfe60fa3e805e0ac73799"
   integrity sha512-HAvN6XzmCQj+js43G9sJRRw8kj/7DvoxN7qhoIN9Xo5ZN1NMljtpyKs/NunXmw0QSWwlgZzNv6tLeEa4xaZ0tg==
-
-min-dom@^4.2.1:
-  version "4.2.1"
-  resolved "https://registry.yarnpkg.com/min-dom/-/min-dom-4.2.1.tgz#7154cd30f48bd81222e1d55eef437be9ca9f505e"
-  integrity sha512-TMoL8SEEIhUWYgkj7XMSgxmwSyGI+4fP2KFFGnN3FbHfbGHVdsLYSz8LoIsgPhz4dWRmLvxWWSMgzZMJW5sZuA==
-  dependencies:
-    component-event "^0.2.1"
-    domify "^1.4.1"
-    min-dash "^4.2.1"
 
 min-dom@^5.3.0:
   version "5.3.0"
@@ -2707,20 +2683,20 @@ mkdirp@^0.5.1:
   dependencies:
     minimist "^1.2.6"
 
-moddle-xml@^11.0.0:
-  version "11.0.0"
-  resolved "https://registry.yarnpkg.com/moddle-xml/-/moddle-xml-11.0.0.tgz#4f6084e7bc09181844f292b795e8752eac93eb9a"
-  integrity sha512-L3Sseepfcq9Uy0iIfqEDTXSoYLva1Y/JGbN/4AMOeQ6cqbu8Ma/SDJIdOFm7smsAa64j2z3SwCGG3FIilQVnUg==
+moddle-xml@^13.0.0:
+  version "13.0.0"
+  resolved "https://registry.yarnpkg.com/moddle-xml/-/moddle-xml-13.0.0.tgz#adfdfae3234acee5f06d47d1e747db947259747c"
+  integrity sha512-gUXOyPiPYvq1XdYzuA/CgHVQDYHTCMjJvfmTBBRN36tEd0yp2GMVMDn1KxyqHGqYmB4EQeHZoSG6r+Pe6gOcvw==
   dependencies:
-    min-dash "^4.0.0"
-    saxen "^10.0.0"
+    min-dash "^5.1.0"
+    saxen "^11.2.0"
 
-moddle@^7.0.0:
-  version "7.2.0"
-  resolved "https://registry.yarnpkg.com/moddle/-/moddle-7.2.0.tgz#7b7d6ba2d4c9196d898ded8d13540e30a8db025b"
-  integrity sha512-x1+JREThy7JBOBR3g2hbOnOfrlC/YAWXX9RzrSZS5HhqeuBly9H/PCtOBtcQs+Y2sjRAXF+WTNSgHvn8Uq+6Yw==
+moddle@^8.2.1:
+  version "8.2.1"
+  resolved "https://registry.yarnpkg.com/moddle/-/moddle-8.2.1.tgz#200a623ec30cb93bc0dac5a952e1ce1f9b9d584d"
+  integrity sha512-20qzO/ZpMGO9j9gdQgXk9bfGxb9wA3JKnGth/21YZKODLrZE4RW/uVMIL5pTskYm34Z61DucBEPkq93qByNsBQ==
   dependencies:
-    min-dash "^4.2.1"
+    min-dash "^5.1.0"
 
 ms@^2.1.1, ms@^2.1.3:
   version "2.1.3"
@@ -3102,10 +3078,10 @@ safe-regex-test@^1.1.0:
     es-errors "^1.3.0"
     is-regex "^1.2.1"
 
-saxen@^10.0.0:
-  version "10.0.0"
-  resolved "https://registry.yarnpkg.com/saxen/-/saxen-10.0.0.tgz#d7d235bcea1b461c6aab8cb413e0e115304f1c9c"
-  integrity sha512-RXsmWok/SAWqOG/f5ADEz51DN9WtZEzqih3e08ranldcaXekxjx8NBKjGh/y5hlowjo0JH/LekBu6gtPFD1G6g==
+saxen@^11.2.0:
+  version "11.2.0"
+  resolved "https://registry.yarnpkg.com/saxen/-/saxen-11.2.0.tgz#fec7492a2606c01dda58b3426be696de36a4952c"
+  integrity sha512-2bG564AAJcm/3vyZC0Uhs/mACrH+4AHMaKHKAB2M5xMqomUZa27FQ7MYaQGFKVcJk/MVzSEQ34A8QZWW+eiWEw==
 
 semver@^6.3.0, semver@^6.3.1:
   version "6.3.2"
@@ -3386,11 +3362,6 @@ terser@^5.43.1:
     acorn "^8.15.0"
     commander "^2.20.0"
     source-map-support "~0.5.20"
-
-tiny-svg@^3.1.2:
-  version "3.1.3"
-  resolved "https://registry.yarnpkg.com/tiny-svg/-/tiny-svg-3.1.3.tgz#c1cc029908bb1473f41c35b6c305117a51bad668"
-  integrity sha512-9mwnPqXInRsBmH/DO6NMxBE++9LsqpVXQSSTZGc5bomoKKvL5OX/Hlotw7XVXP6XLRcHWIzZpxfovGqWKgCypQ==
 
 tiny-svg@^4.1.4:
   version "4.1.4"
